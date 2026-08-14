@@ -292,7 +292,19 @@
     "named": false
   },
   {
+    "type": "argument",
+    "named": false
+  },
+  {
+    "type": "as",
+    "named": false
+  },
+  {
     "type": "ascending",
+    "named": false
+  },
+  {
+    "type": "binds",
     "named": false
   },
   {
@@ -326,11 +338,23 @@
     "named": false
   },
   {
+    "type": "component-types",
+    "named": false
+  },
+  {
     "type": "compound",
     "named": false
   },
   {
+    "type": "controls",
+    "named": false
+  },
+  {
     "type": "default",
+    "named": false
+  },
+  {
+    "type": "defines",
     "named": false
   },
   {
@@ -363,6 +387,10 @@
   },
   {
     "type": "enum",
+    "named": false
+  },
+  {
+    "type": "expressions",
     "named": false
   },
   {
@@ -426,11 +454,19 @@
     "named": false
   },
   {
+    "type": "let",
+    "named": false
+  },
+  {
     "type": "libraries",
     "named": false
   },
   {
     "type": "matrix",
+    "named": false
+  },
+  {
+    "type": "mutable",
     "named": false
   },
   {
@@ -486,7 +522,15 @@
     "named": false
   },
   {
+    "type": "render",
+    "named": false
+  },
+  {
     "type": "reporting",
+    "named": false
+  },
+  {
+    "type": "required",
     "named": false
   },
   {
@@ -498,7 +542,15 @@
     "named": false
   },
   {
+    "type": "self",
+    "named": false
+  },
+  {
     "type": "servers",
+    "named": false
+  },
+  {
+    "type": "set",
     "named": false
   },
   {
@@ -526,6 +578,10 @@
     "named": true
   },
   {
+    "type": "switch",
+    "named": false
+  },
+  {
     "type": "systems",
     "named": false
   },
@@ -550,6 +606,10 @@
     "named": false
   },
   {
+    "type": "using",
+    "named": false
+  },
+  {
     "type": "variant",
     "named": false
   },
@@ -559,6 +619,10 @@
   },
   {
     "type": "webservers",
+    "named": false
+  },
+  {
+    "type": "where",
     "named": false
   },
   {

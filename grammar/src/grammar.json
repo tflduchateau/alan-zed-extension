@@ -223,6 +223,26 @@
         },
         {
           "type": "STRING",
+          "value": "binds"
+        },
+        {
+          "type": "STRING",
+          "value": "render"
+        },
+        {
+          "type": "STRING",
+          "value": "controls"
+        },
+        {
+          "type": "STRING",
+          "value": "expressions"
+        },
+        {
+          "type": "STRING",
+          "value": "component-types"
+        },
+        {
+          "type": "STRING",
           "value": "if"
         },
         {
@@ -308,6 +328,50 @@
         {
           "type": "STRING",
           "value": "is"
+        },
+        {
+          "type": "STRING",
+          "value": "switch"
+        },
+        {
+          "type": "STRING",
+          "value": "as"
+        },
+        {
+          "type": "STRING",
+          "value": "set"
+        },
+        {
+          "type": "STRING",
+          "value": "let"
+        },
+        {
+          "type": "STRING",
+          "value": "argument"
+        },
+        {
+          "type": "STRING",
+          "value": "mutable"
+        },
+        {
+          "type": "STRING",
+          "value": "using"
+        },
+        {
+          "type": "STRING",
+          "value": "where"
+        },
+        {
+          "type": "STRING",
+          "value": "defines"
+        },
+        {
+          "type": "STRING",
+          "value": "required"
+        },
+        {
+          "type": "STRING",
+          "value": "self"
         }
       ]
     },
