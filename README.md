@@ -42,10 +42,22 @@ git rev-parse HEAD   # copy this into extension.toml's [grammars.alan] commit
 git add extension.toml && git commit -m "Pin grammar commit"
 ```
 
-The `commit` field must point at an *ancestor* commit that already contains
-the correct `grammar/` - it can never be the tip commit, since that commit's
-own diff can't reference its own not-yet-computed hash. Two commits per
-change (grammar, then the pin) is the simplest way to satisfy that.
+`commit` must be a raw SHA, not a branch name - Zed's checkout code (`checkout_repo`
+in `zed-industries/zed`'s `crates/extension/src/extension_builder.rs`) runs
+`git fetch --depth 1 origin <rev>` then `git checkout <rev>`. A depth-1 fetch
+of a branch name doesn't create a local ref, so `checkout` would fail; a raw
+SHA works because git can check it out directly (detached HEAD by hash)
+without needing a ref at all. Zed has no "latest" mechanism - this is a plain
+field you maintain by hand.
+
+The `commit` field must also point at an *ancestor* commit that already
+contains the correct `grammar/` - it can never be the tip commit, since that
+commit's own diff can't reference its own not-yet-computed hash. This is
+specific to bundling the grammar in the *same* repo as the extension; a
+separate `tree-sitter-<lang>` repo (the more common pattern, e.g. how
+`prisma`'s Zed extension does it) wouldn't have this self-reference problem -
+worth splitting out if the two-commit dance gets annoying. Two commits per
+change (grammar, then the pin) is the simplest way to satisfy it as-is.
 
 `repository` under `[grammars.alan]` points at
 `git@github.com:tflduchateau/alan-zed-extension.git` (this same repo) -
