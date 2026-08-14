@@ -23,5 +23,5 @@ language = "Alan"
 # top-level `repository` field above).
 [grammars.alan]
 repository = "/Users/lucas/Documents/alan-zed"
-commit = "0000000000000000000000000000000000000000"
+commit = "4baf1dd58ae7e05c8928dcf670780c420ca7483a"
 path = "grammar"
