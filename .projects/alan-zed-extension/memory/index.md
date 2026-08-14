@@ -1,0 +1,1 @@
+- [Zed extension wasm sandbox](zed_extension_wasm_sandbox.md) — no std::fs to worktree, grammar key must match parser symbol, commit must be an ancestor

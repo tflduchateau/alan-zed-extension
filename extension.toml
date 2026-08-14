@@ -18,5 +18,5 @@ language = "Alan"
 # own hash. Update this after each grammar change (see README).
 [grammars.alan]
 repository = "git@github.com:tflduchateau/alan-zed-extension.git"
-commit = "4baf1dd58ae7e05c8928dcf670780c420ca7483a"
+commit = "a0f242763fcde6081dd3c5904197e50ca7c3c0a1"
 path = "grammar"
