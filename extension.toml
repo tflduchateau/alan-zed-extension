@@ -1,0 +1,27 @@
+id = "alan"
+name = "Alan"
+description = "Alan language support: project-local language server (completion, diagnostics, hover, go-to-definition, references, symbols)."
+version = "0.0.1"
+schema_version = 1
+authors = ["Kjerner"]
+repository = "git@github-tflduchateau:tflduchateau/zed-alan-extension.git"
+
+[language_servers.alan]
+name = "Alan Language Server"
+language = "Alan"
+
+# The grammar lives in this same repo, under grammar/ (see the `path` field
+# below) - Zed clones whatever `repository` points at and looks for
+# grammar/src/parser.c inside it. `commit` pins an ancestor commit that
+# already contains a correct grammar/ - it does not need to be (and can't
+# be) the tip commit, since that commit's own content can't reference its
+# own hash. Update this after each grammar change (see README).
+#
+# `repository` here points at this repo's own local path for now, so Zed can
+# `git fetch` it without a GitHub remote existing yet. Once pushed, swap to
+# "git@github-tflduchateau:tflduchateau/zed-alan-extension.git" (matching the
+# top-level `repository` field above).
+[grammars.alan]
+repository = "/Users/lucas/Documents/alan-zed"
+commit = "0000000000000000000000000000000000000000"
+path = "grammar"

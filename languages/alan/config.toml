@@ -1,0 +1,4 @@
+name = "Alan"
+grammar = "alan"
+path_suffixes = ["alan", "control", "grammar", "schema"]
+line_comments = ["// "]

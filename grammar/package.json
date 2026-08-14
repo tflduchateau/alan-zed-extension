@@ -1,0 +1,11 @@
+{
+  "name": "tree-sitter-alan",
+  "version": "0.0.1",
+  "description": "Lexical Tree-sitter grammar for the Alan language (comments, strings, numbers, punctuation, and a curated keyword set) - built for syntax highlighting, not full structural parsing.",
+  "main": "bindings/node",
+  "keywords": ["parser", "lexer", "alan"],
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.0"
+  }
+}
